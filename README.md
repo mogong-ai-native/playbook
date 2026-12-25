@@ -11,12 +11,20 @@
 3. **甘特计划**：拆解里程碑、资源配置与交付节奏
 4. **组织提效**：沉淀智能体（Agent）与最佳实践，建立 AI 原生组织能力
 
-## 内容规划
+## 内容导航
 
-- `01-diagnosis/`：企业 AI 成熟度诊断
-- `02-playbook/`：四阶段转型方法与操作指南
-- `03-cases/`：行业案例（脱敏）
-- `04-templates/`：路线图、甘特计划、场景评估等模板
+| 目录 | 内容 | 入口 |
+| --- | --- | --- |
+| 01-diagnosis/ | 企业 AI 成熟度诊断 | [诊断说明](./01-diagnosis/README.md) · [自评表](./01-diagnosis/ai-maturity-assessment.md) |
+| 02-playbook/ | 四阶段转型方法与操作指南 | [四阶段总览](./02-playbook/README.md) |
+| 03-cases/ | 行业案例（脱敏）与案例模板 | [案例目录](./03-cases/README.md) · [撰写模板](./03-cases/case-template.md) |
+| 04-templates/ | 路线图、甘特计划、场景评估等模板 | [模板库](./04-templates/README.md) |
+
+## 快速开始
+
+1. 用 [企业 AI 成熟度自评表](./01-diagnosis/ai-maturity-assessment.md) 完成一次 30–45 分钟诊断
+2. 按 [四阶段方法](./02-playbook/README.md) 选出 1–3 场必赢之战
+3. 直接复制 [模板库](./04-templates/README.md) 中的表格开始落地
 
 ## 参与共建
 
