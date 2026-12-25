@@ -33,3 +33,9 @@
 ## 商业支持
 
 开源内容面向社区免费开放；企业内训、定制咨询、企业级部署与 FDE（Forward Deployed Engineer）驻场服务，请通过官网 [aizmomo.com](https://aizmomo.com) 联系墨工智能。
+
+开源与商业边界详见 [docs/business-model.md](./docs/business-model.md)。
+
+## License
+
+本仓库文档采用 [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](./LICENSE) 许可。转载或改编请注明来源「墨工智能 · AI 原生组织 Playbook」并以相同许可共享。
